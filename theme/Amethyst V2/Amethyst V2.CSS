@@ -6475,6 +6475,21 @@ textarea.form-control.form-wiki {
 	}
 }
 
+/* Petition优化 */
+#petition-admin-module-box tbody {
+    display: table;
+    width: 100%;
+}
+
+#petition-admin-module-box tr {
+    display: table-row;
+}
+
+#petition-admin-module-box td {
+    display: table-cell;
+    text-align: center;
+}
+
 :root {
     --cleanAll: '(Click to close)';
     --delete-1: 'Warning: ';
