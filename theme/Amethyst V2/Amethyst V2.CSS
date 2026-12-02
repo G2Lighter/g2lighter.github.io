@@ -6458,10 +6458,6 @@ textarea.form-control.form-wiki {
 	width: 100%;
 }
 
-.form-label::after {
-    content: '：';
-}
-
 .admins-only, li.admins-only, #who-rated-page-area div:has(a)::after {
     display: none;
 }
