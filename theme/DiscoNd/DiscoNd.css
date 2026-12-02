@@ -52,6 +52,7 @@
 * {
     -webkit-text-size-adjust: none;
     -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
     color: var(--text-color);
 }
 
