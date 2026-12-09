@@ -46,6 +46,7 @@
     color: var(--text-color);
     background-color: var(--background-color);
     font-size: var(--base-text);
+    overscroll-behavior: none;
 }
 
 /* 前置 */
