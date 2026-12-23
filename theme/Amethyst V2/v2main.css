@@ -12,7 +12,7 @@
 }
 
 /* 圣诞节START */
-/*
+/* */
 #header .printuser a:last-child[href*="https://www.wikidot.com/user:info/"]::before {
     content: '';
     position: absolute;
